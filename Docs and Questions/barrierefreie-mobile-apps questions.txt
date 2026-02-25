@@ -1,0 +1,15 @@
+What are the different user accessibility needs defined in DIN EN 301 549?
+
+What challenges does Anne, a blind screen reader user, face in mobile apps?
+
+How does Christoph with arthritis interact with mobile interfaces?
+
+What tools does Claudia use due to her visual impairment?
+
+What issues does Paul face as a user with Asperger’s?
+
+How should apps support Heinz, an elderly user with hearing and vision issues?
+
+What accessibility needs does Sarah, a deaf user, have for videos?
+
+How can mobile apps help Simone, a user with dyslexia?

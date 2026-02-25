@@ -1,0 +1,26 @@
+Basic Queries
+What trains are available from Karachi to Lahore today?
+
+When does the next bus to Islamabad leave?
+
+Is there any transport from Karachi to Lahore right now?
+
+Are there any evening trains from Karachi to Islamabad?
+
+Time-Specific
+Which train leaves after 6 PM from Karachi to Lahore?
+
+What is the last bus from Karachi to Islamabad today?
+
+If it's 11:30 AM, which transport can I catch for Lahore?
+
+Are there any options early morning tomorrow?
+
+ Day-Specific
+Which buses run from Karachi to Islamabad on Fridays?
+
+What trains are available this Saturday to Lahore?
+
+Is anything available for Lahore on weekends only?
+
+I need a train to Islamabad on Monday — what’s available?

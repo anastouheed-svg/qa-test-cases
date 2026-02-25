@@ -1,0 +1,41 @@
+Questions:
+
+What happens when an email is first moved to quarantine for a user?
+
+How often are users notified about quarantined emails?
+
+What link can users use to log in to the Quarantine Manager without an email notification?
+
+Which login credentials are required to access the Mailfilter?
+
+How can users filter quarantined emails by sender or subject line?
+
+What are the options available after selecting a quarantined email?
+
+What is the difference between ‘Release’ and ‘Release and add to Whitelist’?
+
+Is it possible to restore an email that has been deleted from quarantine?
+
+How can users add senders to the safe sender list without using a quarantine notification?
+
+What happens to emails from senders listed in the blocklist?
+
+How frequently are the safe sender list and blocklist synchronized?
+
+What does the subject line tag “[SPAM]” indicate?
+
+Which tag warns that an email contains a virus?
+
+What should a user do if they receive an email with a shortened URL?
+
+How long are emails retained in the quarantine queue before deletion?
+
+What are examples of actions users can take if they are unsure about an email’s legitimacy?
+
+Can a domain be added to both the safe sender list and blocklist simultaneously?
+
+What should users do if they receive a payment request allegedly from a supervisor?
+
+Why might an email be labeled “[WARNING: VIRUS FOUND]”?
+
+Who should users contact if they are uncertain about handling a quarantined email?

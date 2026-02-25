@@ -1,0 +1,85 @@
+General / Overview
+
+What is the Mazda6e?
+
+What are the synonyms or alternative spellings for Mazda6e?
+
+What are the key features of the Mazda6e?
+
+Variants & Specifications
+
+What battery options are available for the Mazda6e?
+
+What is the power output of the Mazda6e? ---1
+
+What is the energy consumption of the Mazda6e for each battery variant?
+
+What are the CO₂ emissions and CO₂ class of the Mazda6e? ---1
+
+Range & Charging
+
+What is the range of the Mazda6e with the 68.8 kWh battery?
+
+What is the range of the Mazda6e with the 80 kWh Long Range battery?
+
+How fast can the standard battery charge using DC fast charging?
+
+How fast can the Long Range battery charge using DC fast charging?---1
+
+Design & Space
+
+What exterior features does the Mazda6e have?
+
+How many doors does the Mazda6e have? ---0
+
+What is the trunk and frunk storage capacity? ---1 , 0 on prod
+
+What is the maximum towing capacity of the Mazda6e?
+
+What colors are available for the Mazda6e? ----1 , 00 on prod
+
+What interior design principles does the Mazda6e follow? ---1
+
+How adjustable is the driver’s seat? ----1 ,, 0 on prod 
+
+Technology & Infotainment
+
+What displays does the Mazda6e have?  ---1
+
+What is the size of the central touchscreen?
+
+How many speakers does the Mazda6e audio system have and who makes it? ---1
+
+Does the Mazda6e support wireless Apple CarPlay and Android Auto?
+
+What climate control features are available? ---1
+
+Does the Mazda6e have a head-up display? ---1
+
+Connectivity & App
+
+Which platforms is the Mazda6e App available on?
+
+What functions does the Mazda6e App offer?
+
+How many additional drivers can share the vehicle using the app?
+
+Can the app control vehicle features like climate or door locks remotely? ---1
+
+Safety & Assistance
+
+How many airbags does the Mazda6e have? ---1
+
+What driver assistance systems are included in the Mazda6e?
+
+What is the Euro NCAP safety rating of the Mazda6e?
+
+Warranty & Pricing
+
+How long is the Mazda6e warranty?---1 , 00 on prod
+
+What is the starting price of the Mazda6e EV Takumi? ---1
+
+What are the private leasing options for the Mazda6e? ---1
+
+What business incentives exist for the Mazda6e?

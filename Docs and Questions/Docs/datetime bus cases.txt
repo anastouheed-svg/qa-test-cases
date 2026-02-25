@@ -1,0 +1,22 @@
+Train and Bus Schedules from Karachi to Lahore and Islamabad
+
+Train Schedule – Karachi to Lahore
+Green Line - Daily - 08:00 AM
+Khyber Mail - Daily - 11:00 AM
+Karakoram - Monday to Saturday - 04:00 PM
+Awam Express - Tuesday & Friday - 07:00 PM
+
+Train Schedule – Karachi to Islamabad
+Rawal Express - Daily - 09:30 AM
+Tezgam - Monday to Friday - 02:00 PM
+Islamabad Express - Saturday & Sunday - 05:00 PM
+
+Bus Schedule – Karachi to Lahore
+Daewoo Express - Daily - 10:00 AM
+Faisal Movers - Daily - 03:00 PM
+Skyways - Monday to Friday - 09:00 PM
+
+Bus Schedule – Karachi to Islamabad
+Faisal Movers - Daily - 01:00 PM
+Daewoo Express - Friday & Sunday - 06:00 PM
+Waraich - Saturday Only - 11:00 AM
